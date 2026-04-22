@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-court: 47 107 58;
+  --color-navy: 11 31 58;
+  --color-gold: 212 175 55;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-navy-700 antialiased;
+}
